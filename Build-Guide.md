@@ -19,10 +19,10 @@
 
 - Default Configs
 
-  + Xperia X F5121/5122             suzu_diffconfig
-  + Xperia X Compact F5321          kugo_diffconfig
-  + Base diffconfig                 common_diffconfig
-  + Base defconfig                  msm-perf_defconfig
+  + Xperia X F5121/5122 **suzu_diffconfig**
+  + Xperia X Compact F5321 **kugo_diffconfig**
+  + Base diffconfig **common_diffconfig**
+  + Base defconfig **msm-perf_defconfig**
 
 - Generate Defconfig
 
