@@ -4,4 +4,4 @@
 
 ### Index
 
-- [Build Guide](https://github.com/cocafe/xperia-x-compact_kernel_cocore-x/wiki/Build_Guide)
+- [Build Guide](https://github.com/cocafe/xperia-x-compact_kernel_cocore-x/wiki/Build-Guide)
