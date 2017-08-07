@@ -1,4 +1,4 @@
-### About Project
+### About
 
 [cocore-x](https://github.com/cocafe/xperia-x-compact_kernel_cocore-x) is a custom kernel for Sony X Compact F5321
 
