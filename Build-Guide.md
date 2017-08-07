@@ -95,10 +95,10 @@
      2. Flash Kernel
         > fastboot flash boot boot.img
 
-  2. dd (*root permission required*)
+  2. dd
 
-     > \# Push your boot.img to device first \
-     > dd if=boot.img of=/dev/block/bootdevice/by-name/boot
+     Push your boot.img to device first, *root permission required*.
+     > \# dd if=boot.img of=/dev/block/bootdevice/by-name/boot
 
 ### 7. Notice
 
