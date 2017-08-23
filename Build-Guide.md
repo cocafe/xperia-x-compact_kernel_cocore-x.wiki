@@ -9,7 +9,7 @@
 - Utility
 
   1. Get [mkbootimg](https://github.com/cocafe/mkbootimg) for boot.img generation.
-  2. Get [mkbootfs](https://github.com/cocafe/mkbootfs-my) for packing ramdisk files.
+  2. Get [mkbootfs](https://github.com/cocafe/mkbootfs-tools) for packing ramdisk files.
   3. Execute **make** to compile these two utilities
 
 - Toolchain
