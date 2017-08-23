@@ -102,5 +102,5 @@
 
 ### 7. Notice
 
-  1. If you build kernel from stock opensource without any modification, it probably won't boot the system properly.
-  2. To boot stock ROM, you need to disable DM-VERITY, disable selinux in defconfig and [a trick](https://github.com/cocafe/xperia-x-compact_kernel_cocore-x/commit/08f5feae1623ec421c53e5e1431a72657759d860), disable MODULE_SIG_FORCE in kernel. Disable check on /system in fstab of ramdisk. Check my commit history for details.
+  1. If kernel is built from stock opensource without any modifications, it probably won't boot the stock system properly.
+  2. To boot stock system with custom kernel, it needs to disable DM-VERITY, disable selinux in defconfig and [a trick](https://github.com/cocafe/xperia-x-compact_kernel_cocore-x/commit/08f5feae1623ec421c53e5e1431a72657759d860), disable MODULE_SIG_FORCE in kernel. Check out my commit history for details.
